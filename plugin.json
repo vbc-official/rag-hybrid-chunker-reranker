@@ -1,0 +1,21 @@
+{
+  "name": "rag-hybrid-chunker-reranker",
+  "version": "1.0.0",
+  "description": "Zero-API structure-aware chunker, local Okapi BM25 & RRF reranker saving 85-95% doc tokens. | Cat chunk theo cau truc, truy xuat BM25 & RRF noi bo tiet kiem 85-95% token tai lieu.",
+  "author": "VBC",
+  "license": "MIT",
+  "keywords": [
+    "rag",
+    "chunking",
+    "bm25",
+    "rrf",
+    "reranker",
+    "zero-api",
+    "token-optimization",
+    "markdown",
+    "code-fence"
+  ],
+  "skills": [
+    "skills/rag-hybrid-chunker-reranker"
+  ]
+}

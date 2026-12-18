@@ -1,0 +1,20 @@
+{
+  "document": "templates/sample-long-manual.md",
+  "queries": [
+    {
+      "id": "q1",
+      "query": "retry backoff",
+      "expected_keywords": ["compute_retry_backoff", "exponential backoff", "Retry-After"]
+    },
+    {
+      "id": "q2",
+      "query": "circuit breaker HALF_OPEN ERR_CIRCUIT_OPEN",
+      "expected_keywords": ["HALF_OPEN", "ERR_CIRCUIT_OPEN", "nextCircuitState"]
+    },
+    {
+      "id": "q3",
+      "query": "refresh_token_if_needed JWKS",
+      "expected_keywords": ["refresh_token_if_needed", "kid_primary", "expires_at"]
+    }
+  ]
+}
